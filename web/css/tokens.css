@@ -1,0 +1,16 @@
+:root {
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --surface-muted: #F1F5F9;
+  --primary: #0E234E;
+  --secondary: #2051B4;
+  --accent: #EF8422;
+  --text: #0F172A;
+  --text-muted: #64748B;
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --approve: #16A34A;
+  --revisi: #EF8422;
+  --reject: #DC2626;
+  --radius: 10px;
+}
